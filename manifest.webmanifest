@@ -1,0 +1,17 @@
+{
+  "name": "Deriv Signal Scanner",
+  "short_name": "Deriv Scanner",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#07111f",
+  "theme_color": "#07111f",
+  "description": "Deriv live market scanner and technical signals.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
